@@ -25,3 +25,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+.gstack/
+
+# private job-search material, kept local only
+career/
+OGP-Interview-Prep.*
+kulu-*
+sponsor-register.csv
+.DS_Store
