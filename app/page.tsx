@@ -19,13 +19,13 @@ const products: Product[] = [
   {
     slug: "codehere",
     name: "codehere",
-    tagline: "Enterprise-safe AI coding agent with a pre-execution audit layer.",
+    tagline: "Open-source audit and cost layer for AI coding agents: what each agent did, and what it cost.",
     url: "https://codehere.uk",
     archetype: "AI dev tools / safety",
-    status: "Live · npm v0.8.0",
-    stack: ["Claude", "OpenAI", "Local SQLite RAG", "Multi-provider routing"],
+    status: "Live · npm v1.0",
+    stack: ["Claude Agent SDK", "5 agent adapters", "Local-first", "Audit log"],
     signal:
-      "91-page PRD · 20-scenario competitive analysis · on npm at v0.8.0 · 60+ pattern security scan before every AI write",
+      "v1.0 on npm · 1,371 automated tests · pre-execution safety hook · 9 sign-ups and an inbound sandbox request",
   },
   {
     slug: "ravenote",
@@ -36,7 +36,7 @@ const products: Product[] = [
     status: "Live · Chrome Web Store v1.0",
     stack: ["Chrome MV3", "OpenRouter", "Stripe", "Firebase Auth", "Vercel Functions"],
     signal:
-      "Live on Chrome Web Store v1.0 · Stripe-backed Pro tier · OpenRouter fallback routing across 4 providers · usage-based cost reconciliation",
+      "Live on Chrome Web Store v1.0 · Stripe-backed Pro tier · first paying customer · OpenRouter fallback routing across 4 providers",
   },
   {
     slug: "beeready",
@@ -68,7 +68,7 @@ const corporate = [
     company: "Jaguar Land Rover",
     period: "2024 to Present",
     location: "Manchester",
-    signal: "PM-track engineering on connected-vehicle services. Led the enterprise adoption case for agentic AI coding platforms across a 1,000+ engineer organisation.",
+    signal: "PM-track engineering on connected-vehicle services. Contributed to the enterprise evaluation of an AI coding tool for a 1,000+ engineer organisation.",
   },
   {
     role: "Senior Product Manager",
@@ -100,7 +100,7 @@ export default function Home() {
       <section className="border-b bg-background">
         <div className="container mx-auto px-4 py-16 sm:py-24 max-w-5xl">
           <p className="text-xs sm:text-sm font-medium text-muted-foreground mb-6 tracking-[0.2em] uppercase">
-            Muhammad Ega  ·  Senior AI Product Manager
+            Muhammad Ega  ·  AI Product Manager
           </p>
           <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.05] tracking-tight mb-8">
             In AI, evals and cost
@@ -110,8 +110,9 @@ export default function Home() {
             <span className="text-muted-foreground">Not the model.</span>
           </h1>
           <p className="text-base sm:text-lg text-foreground/80 max-w-2xl mb-10 leading-relaxed">
-            Four shipped AI products: codehere, ravenote, beeready, nectic.
+            Building codehere and ravenote; shipped and sunset beeready; relaunching nectic.
             Before that, Senior PM at Mekari, shipping AI compliance to 600+ enterprise customers.
+            Claude Certified Architect (Anthropic).
             Now at Jaguar Land Rover, closing the systems-engineering gap between PM and shipped AI.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 items-start sm:items-center">
@@ -139,7 +140,7 @@ export default function Home() {
           <div className="mb-10">
             <h2 className="font-serif text-2xl sm:text-3xl font-bold mb-2">Shipped AI products</h2>
             <p className="text-muted-foreground text-sm sm:text-base">
-              Four shipped products across four AI product archetypes. Early-stage, building in public and validating PMF.
+              Four shipped products across four AI product archetypes. Early-stage and building in public: two live, one sunset, one relaunching.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">

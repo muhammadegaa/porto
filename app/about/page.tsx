@@ -48,6 +48,13 @@ const education = [
 
 const honors = [
   {
+    title: "Claude Certified Architect – Foundations",
+    org: "Anthropic · March 2026",
+    summary:
+      "Anthropic's certification on designing Claude-based systems: agentic architectures, tool use, and grounding models in real data.",
+    href: "https://verify.skilljar.com/c/8o5njbwqyihb",
+  },
+  {
     title: "2nd Prize · Grab Hack for Good 2022",
     org: "Grab × HackerEarth · Team Round Tofu · Grab Traditional Market",
     summary:
@@ -144,7 +151,7 @@ export default function AboutPage() {
       </section>
 
       <section className="mb-12">
-        <h2 className="font-serif text-xl sm:text-2xl font-bold mb-4">Honors</h2>
+        <h2 className="font-serif text-xl sm:text-2xl font-bold mb-4">Certifications and honors</h2>
         <div className="space-y-4">
           {honors.map((h) => (
             <div key={h.title} className="rounded-lg border p-4 sm:p-5">

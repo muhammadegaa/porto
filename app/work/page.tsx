@@ -4,7 +4,7 @@ import { ArrowUpRight } from "lucide-react"
 export const metadata = {
   title: "Work · Muhammad Ega",
   description:
-    "AI PM case studies (codehere, ravenote, beeready) and six years of product and engineering across Mekari, Shopee, IBM, and Jaguar Land Rover.",
+    "AI PM case studies (codehere, ravenote, beeready, nectic) and six years of product and engineering across Mekari, Shopee, IBM, and Jaguar Land Rover.",
 }
 
 type CaseStudy = {
@@ -20,14 +20,14 @@ const aiCaseStudies: CaseStudy[] = [
   {
     slug: "codehere",
     name: "codehere",
-    subtitle: "Enterprise-safe AI coding agent with pre-execution audit layer.",
+    subtitle: "Open-source, local-first audit and cost layer for the AI coding agents a team already uses.",
     archetype: "AI dev tools / safety",
     liveUrl: "https://codehere.uk",
     highlights: [
+      "One record across five agents (Claude Code, Codex, Aider, Gemini, OpenCode): per-agent cost, what each agent did, a daily report",
+      "Pre-execution safety hook for Claude Code: blocks destructive, credential-leak and injection commands; append-only audit log",
+      "v1.0 on npm with 1,371 automated tests; 9 sign-ups and an inbound sandbox request so far",
       "91-page PRD + 20-scenario competitive analysis (World A–D futures model)",
-      "Pre-execution security gate: 60+ vulnerability patterns audited before every AI write",
-      "Multi-provider LLM orchestration via OpenRouter (Claude, OpenAI, Cohere, local Ollama)",
-      "On npm at v0.8.0; 20+ test suites covering security, context-depth, and git workflows",
     ],
   },
   {
@@ -37,7 +37,7 @@ const aiCaseStudies: CaseStudy[] = [
     archetype: "Consumer AI / monetization",
     liveUrl: "https://ravenote.xyz",
     highlights: [
-      "Live on Chrome Web Store v1.0 with a Stripe-backed Pro tier",
+      "Live on Chrome Web Store v1.0 with a Stripe-backed Pro tier; first paying customer on a lifetime plan",
       "OpenRouter fallback routing across 4 providers (Sonnet 4.6 default, Gemini / Qwen / OpenAI backup)",
       "Usage-based cost reconciliation: webhook ties OpenRouter generation costs to Stripe charges",
       "Free tier bring-your-own-key, Pro tier proxy. Clean separation of cost economics",
@@ -65,7 +65,7 @@ const aiCaseStudies: CaseStudy[] = [
     highlights: [
       "Tackles a SE-Asia-specific gap: sales happens on WhatsApp, PM teams fly blind",
       "LLM summarization over sales conversation logs into weekly product intelligence digest",
-      "Landing live, positioning validated, early private-beta territory",
+      "Landing live; relaunch in progress",
     ],
   },
 ]
@@ -88,7 +88,7 @@ const corporate: Role[] = [
     summary:
       "Product-owning engineering role on connected-vehicle services at JLR's Manchester hub. Took the role on purpose to close the systems gap most AI PMs carry.",
     wins: [
-      "Led the enterprise adoption case for agentic AI coding platforms across a 1,000+ engineer organisation: set the evaluation criteria, ran hands-on assessments with engineering teams, delivered the adoption-readiness recommendation to connected-services leadership.",
+      "Contributed to the enterprise evaluation of an AI coding tool (Kiro) for a 1,000+ engineer organisation, covering adoption readiness, workflow integration and change management. AI tool use at JLR is tightly governed, so my hands-on agent work sits in codehere.",
       "Internal tooling moved SMS verification configuration from a manual workflow to under 60 seconds. Operational throughput up 15%.",
       "Authored 15+ technical user stories and acceptance criteria. Activation funnel conversion up 22% over the tracked quarter.",
       "Wrote customer-benefit cases and engineering trade-offs that fed prioritization reviews with the connected-services team.",

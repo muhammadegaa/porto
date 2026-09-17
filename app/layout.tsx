@@ -22,9 +22,9 @@ const merriweather = Merriweather({
 })
 
 export const metadata = {
-  title: "Muhammad Ega · Senior AI Product Manager",
+  title: "Muhammad Ega · AI Product Manager",
   description:
-    "Senior AI Product Manager shipping AI products across dev tools, consumer SaaS, and vertical voice AI. Previously Senior PM at Mekari, PM at Shopee, Software Specialist at IBM.",
+    "AI Product Manager building AI products in dev tools and consumer AI. Senior PM at Mekari, PM at Shopee, Software Specialist at IBM; now at Jaguar Land Rover. Claude Certified Architect.",
   keywords:
     "Senior AI Product Manager, agentic AI, generative AI, LLM products, AI PM, evals, RAG, voice AI, product strategy, Muhammad Ega",
   metadataBase: new URL("https://itsega.xyz"),
@@ -33,9 +33,9 @@ export const metadata = {
     locale: "en_US",
     url: "https://itsega.xyz",
     siteName: "Muhammad Ega · AI PM Portfolio",
-    title: "Muhammad Ega · Senior AI Product Manager",
+    title: "Muhammad Ega · AI Product Manager",
     description:
-      "AI PM who ships. Products across AI dev tools (codehere), consumer AI (ravenote), and vertical voice AI (beeready).",
+      "AI PM who ships. Products across AI dev tools (codehere) and consumer AI (ravenote).",
     images: [
       {
         url: "/og-image.jpg",
@@ -47,9 +47,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Muhammad Ega · Senior AI Product Manager",
+    title: "Muhammad Ega · AI Product Manager",
     description:
-      "AI PM who ships. Products: codehere, ravenote, beeready.",
+      "AI PM who ships. Products: codehere, ravenote.",
   },
   icons: {
     icon: [

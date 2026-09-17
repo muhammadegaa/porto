@@ -24,17 +24,17 @@ const caseStudies: Record<string, CaseStudy> = {
   codehere: {
     title: "codehere",
     tagline:
-      "An enterprise-safe AI coding agent. Every AI-generated write is audited against 60+ vulnerability patterns before execution.",
+      "An open-source, local-first audit and cost layer for the AI coding agents a team already uses: what each agent cost, a signed record of what it did, and a safety hook that blocks dangerous commands before they run.",
     archetype: "AI dev tools · safety",
-    status: "v0.8.0 on npm · landing live",
+    status: "v1.0 on npm · 9 sign-ups",
     liveUrl: "https://codehere.uk",
     role: "Solo PM + builder, product strategy, PRD, go-to-market",
-    tldr: "An audit-layer CLI that runs 60+ vulnerability pattern checks on any AI-authored diff before execution. Chose CLI over IDE extension to own the governance primitive, not compete on raw coding quality. On npm, now at v0.8.0.",
+    tldr: "Started as an AI coding agent with an audit layer; now a vendor-neutral layer across Claude Code, Codex, Aider, Gemini and OpenCode. One npm install, no account. v1.0 on npm with 1,371 automated tests. Early traction: 9 sign-ups and an inbound request for a sandbox setup.",
     stack: [
-      "Node/TS CLI",
-      "OpenRouter multi-provider (Claude, OpenAI, Cohere, Ollama)",
-      "Local SQLite embeddings (RAG)",
-      "gRPC IPC",
+      "Node/TS CLI + local web UI",
+      "Claude Agent SDK (pre-execution hook)",
+      "Adapters for Claude Code, Codex, Aider, Gemini, OpenCode",
+      "Append-only JSONL audit log",
       "Vercel (landing)",
       "npm distribution",
     ],
@@ -51,14 +51,15 @@ const caseStudies: Record<string, CaseStudy> = {
       {
         heading: "What it does",
         body: [
-          "Multi-provider LLM orchestration via OpenRouter so the user picks Claude, OpenAI, or a local Ollama model. Cost and token usage are tracked per generation.",
-          "A pre-execution security gate pattern-matches 60+ vulnerability classes (OWASP, SSRF, command injection, secret exfiltration) against every AI-authored diff before it runs.",
-          "Local SQLite embeddings index the repo so retrieval is fast, free, and fully offline. No context is sent to third parties without explicit opt-in.",
+          "Tracks sessions across five coding agents and ends the day with one report: what each agent did, what it cost, and a trust score.",
+          "For Claude Code, a pre-execution hook checks every Bash, Edit and Write call in under 5 ms, blocks destructive, credential-leak and injection patterns, and appends each decision to a local audit log.",
+          "Shared project memory, so switching agents does not mean starting cold. Everything stays on the user's machine.",
         ],
       },
       {
         heading: "PM decisions I'm proud of",
         body: [
+          "Changed direction once the market moved. OpenAI and Anthropic now sell enterprise agent platforms, so codehere stopped competing as a coding agent and became the vendor-neutral record for individuals and small teams that run several agents.",
           "Scoped down hard. The original PRD was a full agentic IDE. I cut it to CLI + audit layer because owning one verifiable step beats a half-working competitor to GitHub Copilot.",
           "Wrote a 20-scenario futures analysis (World A–D) to pressure-test positioning: if hyperscalers ship first-party audit, where do we win? If they don't, where do we win? Answer: the \"bring-your-own-agent\" adapter surface where enterprises already have tool proliferation.",
           "Chose Ollama + local SQLite over managed vector DBs. Cost goes to zero on the user side, and enterprises get a story for their security team on day one.",
@@ -78,7 +79,7 @@ const caseStudies: Record<string, CaseStudy> = {
     tagline:
       "A Chrome extension that auto-captures lectures from Udemy and YouTube, generates AI study notes, and quizzes you on them. Live on the Chrome Web Store with a Stripe-backed Pro tier.",
     archetype: "Consumer AI · monetization",
-    status: "v1.0 live on Chrome Web Store · Stripe Pro tier active",
+    status: "v1.0 live on Chrome Web Store · first paying customer",
     liveUrl: "https://ravenote.xyz",
     role: "Solo PM + builder, product, pricing, backend, GTM",
     tldr: "Chrome extension that turns Udemy and YouTube lectures into AI study notes and quizzes. Free tier is bring-your-own-OpenRouter-key; Pro tier proxies through a backend that reconciles generation cost against Stripe revenue. Live on the Chrome Web Store with a paid tier.",
@@ -176,7 +177,7 @@ const caseStudies: Record<string, CaseStudy> = {
     tagline:
       "Reads WhatsApp sales conversations and delivers weekly product intelligence to PM teams. No filters, no drama.",
     archetype: "AI for emerging-market GTM",
-    status: "Landing live, early-stage",
+    status: "Landing live · relaunch in progress",
     liveUrl: "https://nectic.xyz",
     role: "Solo PM + builder, product, positioning, GTM",
     tldr: "LLM summarization of WhatsApp sales conversations into a weekly product intelligence digest for SE Asia PM teams. Weekly cadence chosen over real-time dashboard because PMs do not need another live feed. Landing live, private-beta pilot work in progress.",
