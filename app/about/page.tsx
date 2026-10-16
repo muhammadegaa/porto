@@ -55,6 +55,12 @@ const honors = [
     href: "https://verify.skilljar.com/c/8o5njbwqyihb",
   },
   {
+    title: "AI Cybersecurity and Governance",
+    org: "Columbia+ · October 2026",
+    summary:
+      "Columbia's certificate on securing AI systems and governing their use in organisations.",
+  },
+  {
     title: "2nd Prize · Grab Hack for Good 2022",
     org: "Grab × HackerEarth · Team Round Tofu · Grab Traditional Market",
     summary:
