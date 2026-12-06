@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils"
 const navigation = [
   { name: "Work", href: "/work" },
   { name: "About", href: "/about" },
-  { name: "Contact", href: "mailto:simatupang.ega@gmail.com?subject=AI%20PM%20role", external: true },
+  { name: "Contact", href: "mailto:simatupang.ega@gmail.com", external: true },
 ]
 
 export function SiteHeader() {

@@ -6,7 +6,6 @@ import { cn } from "@/lib/utils"
 import { ThemeProvider } from "@/components/theme-provider"
 import { SiteHeader } from "@/components/site-header"
 import { SiteFooter } from "@/components/site-footer"
-import { SplashScreen } from "@/components/splash-screen"
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -22,34 +21,33 @@ const merriweather = Merriweather({
 })
 
 export const metadata = {
-  title: "Muhammad Ega · AI Product Manager",
+  title: "Muhammad Ega · Product Manager",
   description:
-    "AI Product Manager building AI products in dev tools and consumer AI. Senior PM at Mekari, PM at Shopee, Software Specialist at IBM; now at Jaguar Land Rover. Claude Certified Architect.",
-  keywords:
-    "Senior AI Product Manager, agentic AI, generative AI, LLM products, AI PM, evals, RAG, voice AI, product strategy, Muhammad Ega",
+    "Product manager in Manchester. Six years across product and engineering at IBM, Shopee, Mekari and Jaguar Land Rover.",
+  keywords: "Product Manager, Technical Product Manager, AI Product Manager, Product Owner, Muhammad Ega",
   metadataBase: new URL("https://itsega.xyz"),
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "https://itsega.xyz",
-    siteName: "Muhammad Ega · AI PM Portfolio",
-    title: "Muhammad Ega · AI Product Manager",
+    siteName: "Muhammad Ega",
+    title: "Muhammad Ega · Product Manager",
     description:
-      "AI PM who ships. Products across AI dev tools (codehere) and consumer AI (ravenote).",
+      "Product manager in Manchester. Six years across product and engineering at IBM, Shopee, Mekari and Jaguar Land Rover.",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Muhammad Ega · AI Product Manager",
+        alt: "Muhammad Ega · Product Manager",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Muhammad Ega · AI Product Manager",
+    title: "Muhammad Ega · Product Manager",
     description:
-      "AI PM who ships. Products: codehere, ravenote.",
+      "Product manager in Manchester. Six years across product and engineering.",
   },
   icons: {
     icon: [
@@ -75,7 +73,6 @@ export default function RootLayout({
         )}
       >
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>
-          <SplashScreen />
           <div className="relative flex min-h-screen flex-col">
             <SiteHeader />
             <main className="flex-1">{children}</main>

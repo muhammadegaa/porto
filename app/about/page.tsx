@@ -4,31 +4,22 @@ import { Github, Linkedin, Mail } from "lucide-react"
 export const metadata = {
   title: "About · Muhammad Ega",
   description:
-    "Senior product manager in Manchester. MSc Human-Computer Interaction, University of Birmingham (Distinction). Interested in AI product work that ships.",
+    "Product manager in Manchester. Six years across product and engineering. MSc Human-Computer Interaction, University of Birmingham (Distinction).",
 }
 
 const skills = [
-  "Agentic AI in production",
-  "Generative AI",
-  "LLM applications",
-  "Evals & rubric-based scoring",
-  "Model routing & fallback",
-  "RAG & embeddings",
-  "Voice AI (ElevenLabs)",
-  "Cost-aware model selection",
-  "Conversational AI",
-  "Product discovery",
-  "0→1 product development",
-  "API-first platforms",
-  "Stakeholder management",
-  "Roadmap ownership",
-  "Prompt engineering",
-  "Stripe / usage-based billing",
+  "Roadmaps and prioritisation",
+  "Customer discovery and user research",
+  "Requirements, user stories and acceptance criteria",
+  "Release sign-off and test plans",
+  "Public APIs and webhooks",
+  "Conversational AI in production",
+  "LLM evaluation and rubric scoring",
+  "Multi-provider model routing",
   "Chrome extensions (MV3)",
-  "Product analytics (Amplitude, Mixpanel)",
-  "SQL & Python",
-  "Figma",
-  "Jira / Confluence",
+  "Amplitude, Mixpanel",
+  "SQL, Python, TypeScript, Kotlin",
+  "Jira, Confluence, Figma",
 ]
 
 const education = [
@@ -93,35 +84,29 @@ export default function AboutPage() {
         <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold mb-6">About</h1>
         <div className="space-y-4 text-base sm:text-lg leading-relaxed text-foreground/90">
           <p>
-            Hi, I'm Ega. I'm a senior product manager based in Manchester, building AI products in
-            public and working at Jaguar Land Rover on connected-vehicle services.
+            I&apos;m Ega, a product manager based in Manchester. I&apos;ve spent six years across product and
+            engineering.
           </p>
           <p>
-            My path has run through AI automation (IBM, 2020), marketplace growth (Shopee, 2022),
-            API-first enterprise SaaS (Mekari, 2023–2024), and now automotive platform work. In
-            parallel, I've been shipping small AI products end-to-end:{" "}
+            I started at IBM in Jakarta, building automation and a COVID-19 exposure-tracing chatbot, then owned
+            seller onboarding at Shopee. At Mekari I was the only product manager on Mekari Sign, an e-signature
+            product for enterprise customers. In 2024 I moved to the UK to join Jaguar Land Rover as a product
+            engineer on the connected-vehicle app, which launched in September 2026.
+          </p>
+          <p>
+            On my own time I build small AI products:{" "}
             <Link href="/work/codehere" className="underline underline-offset-4 font-medium">
               codehere
             </Link>
             ,{" "}
             <Link href="/work/ravenote" className="underline underline-offset-4 font-medium">
               ravenote
-            </Link>
-            ,{" "}
+            </Link>{" "}
+            and{" "}
             <Link href="/work/beeready" className="underline underline-offset-4 font-medium">
               beeready
             </Link>
-            , and{" "}
-            <Link href="/work/nectic" className="underline underline-offset-4 font-medium">
-              nectic
-            </Link>
-            {" "}to stay close to the actual tradeoffs that matter in LLM products: evals, cost, latency,
-            and where to route which model.
-          </p>
-          <p>
-            I&apos;m most interested in AI PM roles where the bar is not &ldquo;ship a feature with an
-            LLM in it&rdquo; but &ldquo;build a product where the evals, the routing, and the cost model
-            are the product.&rdquo; That&apos;s the work I care about.
+            .
           </p>
         </div>
       </header>
@@ -180,7 +165,7 @@ export default function AboutPage() {
       </section>
 
       <section>
-        <h2 className="font-serif text-xl sm:text-2xl font-bold mb-4">Let's connect</h2>
+        <h2 className="font-serif text-xl sm:text-2xl font-bold mb-4">Contact</h2>
         <div className="flex flex-wrap gap-4">
           {socialLinks.map((link) => {
             const Icon = link.icon
