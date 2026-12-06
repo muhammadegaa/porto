@@ -4,7 +4,7 @@ import { Github, Linkedin, Mail } from "lucide-react"
 export const metadata = {
   title: "About · Muhammad Ega",
   description:
-    "Product manager in Manchester. Six years across product and engineering. MSc Human-Computer Interaction, University of Birmingham (Distinction).",
+    "Product manager for platforms, APIs and AI in production, based in Manchester. MSc Human-Computer Interaction, University of Birmingham (Distinction).",
 }
 
 const skills = [
@@ -84,17 +84,20 @@ export default function AboutPage() {
         <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold mb-6">About</h1>
         <div className="space-y-4 text-base sm:text-lg leading-relaxed text-foreground/90">
           <p>
-            I&apos;m Ega, a product manager based in Manchester. I&apos;ve spent six years across product and
-            engineering.
+            I&apos;m Ega, a product manager in Manchester. I&apos;ve worked in both product and engineering roles, and
+            the decisions I&apos;m proudest of are platform decisions: replacing one-off client builds at Mekari with a
+            self-serve API, and taking market rules at Jaguar Land Rover out of the code so a new market no longer
+            needs a code change.
           </p>
           <p>
-            I started at IBM in Jakarta, building automation and a COVID-19 exposure-tracing chatbot, then owned
-            seller onboarding at Shopee. At Mekari I was the only product manager on Mekari Sign, an e-signature
-            product for enterprise customers. In 2024 I moved to the UK to join Jaguar Land Rover as a product
-            engineer on the connected-vehicle app, which launched in September 2026.
+            I started at IBM in Jakarta, running AI and automation in production for enterprise clients. At Shopee, I
+            owned seller onboarding for 2.8M+ sellers. At Mekari, I was the only product manager on Mekari Sign, where
+            I owned the platform, API and AI roadmap, presented it to C-level and VP leadership, and mentored two
+            junior product managers. In 2024, I moved to the UK to join Jaguar Land Rover as a product engineer,
+            writing production code for the connected-vehicle app that launched in September 2026.
           </p>
           <p>
-            On my own time I build small AI products:{" "}
+            Outside work, I build and launch my own products:{" "}
             <Link href="/work/codehere" className="underline underline-offset-4 font-medium">
               codehere
             </Link>

@@ -23,7 +23,7 @@ const merriweather = Merriweather({
 export const metadata = {
   title: "Muhammad Ega · Product Manager",
   description:
-    "Product manager in Manchester. Six years across product and engineering at IBM, Shopee, Mekari and Jaguar Land Rover.",
+    "Product manager for platforms, APIs and AI in production. Six years across product and engineering at IBM, Shopee, Mekari and Jaguar Land Rover.",
   keywords: "Product Manager, Technical Product Manager, AI Product Manager, Product Owner, Muhammad Ega",
   metadataBase: new URL("https://itsega.xyz"),
   openGraph: {
@@ -33,7 +33,7 @@ export const metadata = {
     siteName: "Muhammad Ega",
     title: "Muhammad Ega · Product Manager",
     description:
-      "Product manager in Manchester. Six years across product and engineering at IBM, Shopee, Mekari and Jaguar Land Rover.",
+      "Product manager for platforms, APIs and AI in production. Six years across product and engineering at IBM, Shopee, Mekari and Jaguar Land Rover.",
     images: [
       {
         url: "/og-image.jpg",

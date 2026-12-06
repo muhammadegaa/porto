@@ -15,13 +15,13 @@ type Project = {
 const projects: Record<string, Project> = {
   codehere: {
     title: "codehere",
-    tagline: "An open-source check that re-runs the tests an AI coding agent claims passed.",
+    tagline: "Verification for AI coding agents.",
     status: "On npm",
     link: "https://github.com/muhammadegaa/codehere",
-    role: "Built on my own time: product and code",
+    role: "Independent product: product decisions and build",
     what: [
-      "An AI coding agent can report that its tests passed when they did not. codehere re-runs the tests the agent says passed and reports each claim that does not hold.",
-      "It is open source and published on npm.",
+      "An AI coding agent can report that its tests passed when they didn't. codehere re-runs every test the agent says passed and flags each claim that fails, so a team can check the agent's report before it merges anything.",
+      "It's open source and published on npm.",
     ],
     results: [
       "Caught 12 of 14 false claims with zero false alarms in a 22-case evaluation.",
@@ -33,24 +33,22 @@ const projects: Record<string, Project> = {
     tagline: "A Chrome extension that turns lecture videos into study notes.",
     status: "Live on the Chrome Web Store",
     link: "https://ravenote.xyz",
-    role: "Built on my own time: product, code and pricing",
+    role: "Independent product: product decisions, build and pricing",
     what: [
-      "ravenote converts lecture videos into study notes inside the browser.",
-      "Each request is routed to on-device Chrome AI, a hosted proxy, or the user's own model key (Claude, Gemini or OpenAI).",
+      "ravenote builds study notes from lecture videos inside the browser. Each request is routed between on-device Chrome AI, a hosted proxy and the user's own model key for Claude, Gemini or OpenAI.",
     ],
-    results: ["Launched a Stripe Pro tier.", "1 paying customer."],
+    results: ["Launched with a Stripe Pro tier.", "First paying customer."],
   },
   beeready: {
     title: "beeready",
-    tagline: "A voice interview coach that scores mock interviews against official rubrics.",
-    status: "Sunset",
+    tagline: "A voice interview coach scored against official rubrics.",
+    status: "Retired",
     link: "",
-    role: "Built on my own time: product, code and evaluation",
+    role: "Independent product: product decisions, build and evaluation",
     what: [
-      "Candidates run a spoken mock interview and get a score against the official rubric for that interview.",
-      "Built with OpenAI, Whisper and ElevenLabs.",
+      "Candidates run a spoken mock interview and get a score against that interview's official rubric. It's built on OpenAI, Whisper and ElevenLabs.",
     ],
-    results: ["Calibrated on 50 hand-graded sessions.", "Product now sunset."],
+    results: ["Scoring was calibrated on 50 hand-graded sessions.", "The product is now retired."],
   },
 }
 
@@ -128,8 +126,8 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
         <div className="rounded-lg bg-muted/30 border p-6 sm:p-8">
           <h2 className="font-serif text-xl sm:text-2xl font-bold mb-3">Contact</h2>
           <p className="text-base text-foreground/80 leading-relaxed mb-5">
-            Based in Manchester. Open to product manager and product owner roles in the UK. Email is the fastest
-            way to reach me.
+            Based in Manchester and open to product roles in the UK, especially platforms, APIs and AI in
+            production. Email is the fastest way to reach me.
           </p>
           <div className="flex flex-col sm:flex-row gap-3">
             <a
